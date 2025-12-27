@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+
+    font-family: "Montserrat",
+        sans-serif;
+}
+
+body {
+    background: #F2994A;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to left, #F2C94C, #F2994A);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to left, #F2C94C, #F2994A);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+
+}
+
+
+
+.enviado {
+    width: 500px;
+    height: 200px;
+    box-shadow: 2px 2px 10px #24252a3f;
+    background-color: #ffffff;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-top: 240px;
+
+
+    animation: bounceInDown;
+    animation-duration: 2s;
+}
+
+.titulo {
+    text-align: center;
+    padding: 20px;
+    font-size: 23px;
+
+    background: -webkit-linear-gradient(#F2C94C, #F2994A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+
+}
+
+.link-contacto {
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    color: #ffffff;
+    border-radius: 50px;
+
+
+    background: #F2994A;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to left, #F2C94C, #F2994A);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to left, #F2C94C, #F2994A);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    box-shadow: 2px 2px 10px #24252a3f;
+}
+
+.link-contacto:hover {
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    color: #ffffff;
+    border-radius: 50px;
+
+
+    background: #F2994A;
+    background: -webkit-linear-gradient(to left, #f2c84ced, #F2994Aed);
+    background: linear-gradient(to left, #F2C94Ced, #F2994Aed);
+    box-shadow: 2px 2px 10px #24252a3f;
+}
+
+
+
+.fa-check-circle {
+    color: rgb(44, 44, 44);
+    padding: 4px;
+}
+
+
+@media (max-width: 1000px) {
+    .enviado {
+        width: 850px;
+        height: 300px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.384);
+        background-color: #ffffff;
+        border-radius: 20px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        margin-left: auto;
+        margin-right: auto;
+
+        margin-top: 740px;
+
+    }
+
+    .titulo {
+        text-align: center;
+        padding: 10px;
+        color: rgb(44, 44, 44);
+        font-size: 42px;
+
+    }
+
+    .link-contacto {
+        text-align: center;
+        padding: 25px;
+        font-size: 40px;
+        background-color: rgb(44, 44, 44);
+        color: #ffffff;
+        border-radius: 50px;
+    }
+
+    .fa-check-circle {
+        color: rgb(44, 44, 44);
+    }
+}
+

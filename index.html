@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Las Delicias De Mamá Chilito</title>
+    <meta name="description" content="">
+
+    <link rel="shortcut icon" href="./image/logonormal.png" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:500&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="./assest/CSS/sheetslider.min.css">
+    <link rel="stylesheet" href="./assest/CSS/indexprincipalv7.3.css">
+
+    <script src="./assest/JS/jquery-3.2.1.js"></script>
+    <script src="./assest/JS/script.js"></script>
+    <script src="https://kit.fontawesome.com/2bfa4a668c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+</head>
+
+<body>
+
+
+    <!-- Messenger plugin del chat Code -->
+    <div id="fb-root"></div>
+
+    <!-- Your plugin del chat code -->
+    <div id="fb-customer-chat" class="fb-customerchat">
+    </div>
+
+    <script>
+        var chatbox = document.getElementById('fb-customer-chat');
+        chatbox.setAttribute("page_id", "101210931859158");
+        chatbox.setAttribute("attribution", "biz_inbox");
+
+        window.fbAsyncInit = function () {
+            FB.init({
+                xfbml: true,
+                version: 'v11.0'
+            });
+        };
+
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s);
+            js.id = id;
+            js.src = 'https://connect.facebook.net/es_LA/sdk/xfbml.customerchat.js';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+    </script>
+
+
+
+
+    <header>
+        <img class="logo" src="./image/logonormal.png" width="110px" alt="Las delicias de mamá chilio">
+        <nav>
+            <ul class="nav__links">
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#sobrenosotros">Sobre nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <div class="banner-presentacion">
+
+        <DIV data-aos="fade-right" data-aos-easing="linear">
+            <h1 class="text-presentacion">Bienvenidos a las delicias</h1>
+            <h1 class="text-presentacion-dos"> de Mamá Chilito</h1>
+            <a class="whatsapp-header" href="https://api.whatsapp.com/send/?phone=50686338619&text&app_absent=0"
+                target="_blanck">Hablar por WhapsApp<i class="fab fa-whatsapp WASSAP"></i>
+            </a>
+        </DIV>
+
+    </div>
+
+    <div data-aos="fade-up" class="presentacion-producto">
+        <div class="texts-presentacion-producto cuadro">
+
+            <h1 class="titulo-texts-presentacion-producto cuadro">
+                Las Delicias De Mamá Chilito
+            </h1>
+
+            <p class="parrafo-texts-presentacion-producto cuadro">
+                Bienvenidos a las delicias de Mamá Chilito, trabajamos duro todos los días para hacer los mejores
+                productos para nuestros clientes. En nuestro sitio web, le mostraremos nuestros productos con la
+                posibilidad de realizar pedidos confiables y rápidos
+                a través de WhatsApp. Puede optar por pagar mediante Sinpe móvil y en efectivo. Hacemos envíos gratis en
+                Cartago y sus
+                alrededores.
+            </p>
+
+        </div>
+
+        <div class="imagen-presentacion-producto">
+            <img loading="lazy" src="./image/pastelpng.png" alt="">
+        </div>
+    </div>
+
+
+
+
+    <div class="back-prod">
+
+        <div id="productos" class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none"
+                style="height: 100%; width: 100%;">
+                <path d="M-19.70,110.10 C150.00,149.96 271.49,-49.98 501.74,131.81 L500.00,0.00 L0.00,0.00 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+        <div class="padd-prod">
+            <h1 class="sobrenosotros">Nuestros Productos</h1>
+
+            <div class="productos">
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <div class="imager-drown">
+                        <img loading="lazy" class="imagen-producto" src="./image/quequeseco.jpg" alt="">
+                    </div>
+                    <p class="nombre-precio-producto">Queque seco ₡6000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/quequesecodecorado.jpg" alt="">
+                    <p class="nombre-precio-producto">Queque seco decorado ₡7000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/postre de fresa.jpg" alt="">
+                    <p class="nombre-precio-producto">Mousse de fresa x5 ₡4000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/packdedelicia.jpg" alt="">
+                    <p class="nombre-precio-producto">Pack de delicias ₡1200</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/puredepapa-venta.jpg" alt="">
+                    <p class="nombre-precio-producto">Pure de papa especial ₡9000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/panes.jpg" alt="">
+                    <p class="nombre-precio-producto">Pan casero ₡1000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/nidos.jpg" alt="">
+                    <p class="nombre-precio-producto">Alfajores ₡1000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/panes-.jpg" alt="">
+                    <p class="nombre-precio-producto">Pan casero ₡1000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/cheeskake.jpg" alt="">
+                    <p class="nombre-precio-producto">Tarta Fria-Pie de Limon ₡12.000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/Cheesecake-melocoton.jpg" alt="">
+                    <p class="nombre-precio-producto">Cheeskake de melocoton ₡12.000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/empanadas.jpg" alt="">
+                    <p class="nombre-precio-producto">Empanadas ₡1000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/cheeskake-decorado.jpg" alt="">
+                    <p class="nombre-precio-producto">Cheeskake decorado ₡12.000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/nidos-de-amor-web.jpg" alt="">
+                    <p class="nombre-precio-producto">Nidos ₡1000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/quequeMarmoliado-web.jpg" alt="">
+                    <p class="nombre-precio-producto">Queque marmoliado ₡5.000</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                    class="producto">
+                    <img loading="lazy" class="imagen-producto" src="./image/pie-de-limon-web.jpg" alt="">
+                    <p class="nombre-precio-producto">Pie de limon y chocolate ₡12.000</p>
+                </div>
+
+            </div>
+
+
+
+            <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                href="https://api.whatsapp.com/send/?phone=50686338619&text&app_absent=0" target="_blanck"
+                class="contacto-producto">
+                <p class="arrows">Hablar por WhapsApp<i class="fab fa-whatsapp WASSAP"></i></p>
+            </a>
+
+            <a data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                href="./elegirMetodo.html" class="contacto-producto">
+                <p class="arrows"><i class="fas fa-arrow-right "></i>Hacer un pedido<i class="fas fa-arrow-left"></i>
+                </p>
+            </a>
+
+        </div>
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C150.00,149.96 349.20,-49.98 500.00,49.98 L500.00,149.96 L0.00,149.96 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+    </div>
+
+
+
+
+
+
+    <div id="sobrenosotros">
+
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M-19.70,110.10 C150.00,149.96 271.49,-49.98 501.74,131.81 L500.00,0.00 L0.00,0.00 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+
+        <h1 class="sobrenosotros">Sobre nosotros</h1>
+
+        <div class="productos">
+
+            <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" data-aos-duration="1000" class="producto">
+                <img class="imagen-producto" src="./image/yorleny.jpg" alt="">
+                <p class="nombre-precio-producto">Yorleny González Loaiza<br>Panadera</p>
+            </div>
+
+            <div data-aos="fade-down" data-aos-anchor-placement="center-bottom" data-aos-duration="1000"
+                class="producto">
+                <img class="imagen-producto" src="./image/josue.jpg" alt="">
+                <p class="nombre-precio-producto">Josué Rivera González<br>Estudiante de Ing en Software</p>
+            </div>
+        </div>
+
+
+
+        <div data-aos="zoom-in-up" data-aos-duration="1000" class="presentacion-producto-dos">
+            <div class="texts-presentacion-producto-dos cuadro-dos">
+
+                <h1 class="titulo-texts-presentacion-producto-dos cuadro-dos">
+                    Nuestra historia
+                </h1>
+
+                <p class="parrafo-texts-presentacion-producto-dos cuadro-dos">
+                    Soy Yorleny González Loaiza y nosotros somos Las Delicias De Mamá Chilito un
+                    PYME que se creo en el 2017 con el propósito de hacer un pan de calidad para todos nuestros
+                    clientes, fue hasta el
+                    2020 donde nos pusimos mas serios con la empresa para cada semana mejorar mas y mas en nuestro
+                    producto.
+                    Nos expandimos mucho en varias áreas de Cartago con un 99% de clientes satisfechos y más del 70% de
+                    ellos han vuelto ha comprar nuestros productos. También junto a mi hijo, Josué Rivera nos integramos
+                    a
+                    las redes sociales y a nuestra pagina web para tener mayor posibilidad de llegar a nuevos mercados y
+                    expandirnos. También agregar de que tengo 20 años de experiencia en el area de panaderia. Muchas
+                    gracias por su atención.
+
+                </p>
+
+            </div>
+        </div>
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C150.00,149.96 349.20,-49.98 500.00,49.98 L500.00,149.96 L0.00,149.96 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+    </div>
+
+
+
+    <div class="contacto" id="contacto">
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M-19.70,110.10 C150.00,149.96 271.49,-49.98 501.74,131.81 L500.00,0.00 L0.00,0.00 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+
+        <h1 class="sobrenosotros">Contacto</h1>
+
+        <form action="./envia.php" method="POST" class="form_contact">
+            <div class="user_info">
+                <label for="names"><i class="fas fa-user-alt"></i>Nombre</label>
+                <input type="text" id="names" name="nombre" required>
+
+                <label for="phone"><i class="fab fa-whatsapp"></i></i>WhapsApp</label>
+                <input type="text" id="phone" name="telefono">
+
+                <label for="email"><i class="fas fa-at"></i>Correo electronico</label>
+                <input type="text" id="email" name="correo" required>
+
+                <label for="mensaje"><i class="fas fa-envelope xdpad"></i>Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+
+                <input type="submit" class="btnSend" value="Enviar Mensaje" id="btnSend">
+            </div>
+        </form>
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C150.00,149.96 349.20,-49.98 500.00,49.98 L500.00,149.96 L0.00,149.96 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+    </div>
+
+
+    <div class="proyecto-ayuda">
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M-19.70,110.10 C150.00,149.96 271.49,-49.98 501.74,131.81 L500.00,0.00 L0.00,0.00 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+        <h1 class="proyecto-text">Este proyecto se a creado gracias a</h1>
+
+        <div class="images">
+
+            <div data-aos="fade-up" class="imagenes-ayuda">
+                <img src="./image/fideas.png" alt="" class="marg-size-image">
+            </div>
+
+            <div data-aos="fade-down" class="imagenes-ayuda">
+                <img src="./image/escencilcr.png" alt="" class="marg-size-image">
+            </div>
+
+            <div data-aos="fade-up" class="imagenes-ayuda">
+                <img src="./image/pymes.png" alt="" class="marg-size-image">
+            </div>
+
+
+        </div>
+
+
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M0.00,49.98 C150.00,149.96 349.20,-49.98 500.00,49.98 L500.00,149.96 L0.00,149.96 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+    </div>
+
+
+
+
+    <div class="wave-footer">
+
+        <div class="wave-h"><svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
+                <path d="M-19.70,110.10 C150.00,149.96 271.49,-49.98 501.74,131.81 L500.00,0.00 L0.00,0.00 Z"
+                    style="stroke: none; fill: rgb(255, 255, 255);"></path>
+            </svg></div>
+
+        <footer>
+
+            <div class="correo-logo">
+                <div class="">
+                    <img class="imagen-footer" src="./image/logoblanco.png" alt="Las Delicias de Mama Chilito">
+                </div>
+
+                <div class="correo-info">
+                    <p class="info-del-footer">Si quieres contactarnos para una cotización puedes hacerlo al correo
+                        o bien por medio de nuestras Redes Sociales<i class="fas fa-thumbs-up"></i></p>
+                </div>
+
+            </div>
+
+
+
+
+            <div id="fb-root"></div>
+            <script async defer crossorigin="anonymous"
+                src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v11.0" nonce="nCEOkTS7"></script>
+
+
+
+            <div class="redes-footer">
+                <div class="redes-del-footer">
+
+                    <a data-aos="fade-right" class="redes-del-footer-uno"
+                        href="https://api.whatsapp.com/send/?phone=50686338619&text&app_absent=0" target="_blank"><i
+                            class="fab fa-whatsapp COLOR-HOVER"></i></a>
+
+                    <a data-aos="fade-left" class="redes-del-footer-uno"
+                        href="https://www.facebook.com/Las-Delicias-de-Mama-Chilito-101210931859158/photos/?ref=page_internal"
+                        target="_blank"><i class="fab fa-facebook-f COLOR-HOVER"></i></i></a>
+
+                    <a data-aos="fade-right" class="redes-del-footer-uno"
+                        href="https://www.instagram.com/lasdeliciasdemamachilito/" target="_blank"><i
+                            class="fab fa-instagram COLOR-HOVER"></i></a>
+
+                    <a data-aos="fade-left" class="redes-del-footer-uno"
+                        href="mailto:lasdeliciasdemamachilito@gmail.com" target="_blank"><i
+                            class="far fa-envelope COLOR-HOVER"></i></a>
+
+                    <a data-aos="fade-right" class="redes-del-footer-uno" href="https://goo.gl/maps/PN6i4iWJQ6FK7kBDA"
+                        target="_blank"><i class="fas fa-map-marker-alt COLOR-HOVER"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2021 Las Delicias de Mamá Chilito. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+    </div>
+
+
+    <script>
+        var $root = $('html, body');
+
+        $('a[href^="#"]').click(function () {
+            var href = $.attr(this, 'href');
+
+            $root.animate({
+                scrollTop: $(href).offset().top
+            }, 500, function () {
+                window.location.hash = href;
+            });
+
+            return false;
+        });
+    </script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script type="text/javascript" src="./asses t/JS/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>PEDIDO POR WHATSAPP - LAS DELICIAS DE MAMÁ CHILITO</title>
+
+    <link rel="shortcut icon" href="./image/logonormal.png" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./assest/CSS/reset.min.css" />
+    <link rel="stylesheet" href="./assest/CSS/whatsAppMetodo.css" />
+
+    <script src="./assest/JS/jquery-3.2.1.js"></script>
+    <script src="./assest/JS/scriptWhatsApp.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/2bfa4a668c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <style>
+        select {
+        background: rgb(255, 255, 255);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <a href="./elegirMetodo.html">
+        <i class="fas fa-arrow-circle-left"></i>
+    </a>
+
+    <h1 class="sobrenosotros" id="productos">Pedido por WhatsApp</h1>
+
+    <form class="form_contact" id="form">
+        <div class="user_info">
+            <label for="names"><i class="fas fa-user-alt"></i>Nombre</label>
+            <input type="text" id="names" name="nombre" required>
+
+            <label for="phone"><i class="fas fa-bread-slice"></i>Producto</label>
+            <select type="text" id="producto" name="telefono" required>
+                <option value="" disabled selected hidden>Seleccione un producto</option>
+                <option value="QUEQUE SECO ₡5000">QUEQUE SECO ₡5000</option>
+                <option value="QUEQUE SECO DECORADO ₡7000">QUEQUE SECO DECORADO ₡7000</option>
+                <option value="MUS DE FRESA x5 ₡4000">MUS DE FRESA x5 ₡4000</option>
+                <option value="PACK DE DELICIAS ₡1200">PACK DE DELICIAS ₡1200</option>
+                <option value="PURE DE PAPA ₡9000">PURE DE PAPA ₡9000</option>
+                <option value="CANGREJOS ₡1000">CANGREJOS ₡1000</option>
+                <option value="EMPANADAS DE POLLO ₡1000">EMPANADAS DE POLLO ₡1000</option>
+                <option value="EMPANADAS CON DULCE DE LECHE ₡1000">EMPANADAS CON DULCE DE LECHE ₡1000</option>
+                <option value="CHEESECAKE DE MELOCOTON ₡12.000">CHEESECAKE DE MELOCOTON ₡12.000</option>
+                <option value="CHEESECAKE DE LIMON ₡12.000">CHEESECAKE DE LIMON ₡12000</option>
+                <option value="PAN DULCE ₡1000">PAN DULCE ₡1000</option>
+                <option value="PAN DE CANELA ₡1000">PAN DE CANELA ₡1000</option>
+                <option value="PAN DE ESPECIES ₡1000">PAN DE ESPECIES ₡1000</option>
+                <option value="PAN SALADO ₡1000">PAN SALADO ₡1000</option>
+                <option value="TAMAL ₡1000">TAMAL ₡1000</option>
+                <option value="GALLETAS DE MANTEQUILLA ₡1000">GALLETAS DE MANTEQUILLA ₡1000</option>
+                <option value="GALLETAS DE MAIZENA ₡1000">GALLETAS DE MAIZENA ₡1000</option>
+                <option value="NIDOS ₡1000">NIDOS ₡1000</option>
+                <option value="TARTA FRIA-PIE DE LIMON ₡12.000">TARTA FRIA-PIE DE LIMON ₡12.000</option>
+            </select>
+
+            <label for="email"><i class="fas fa-cart-plus"></i>Cantidad</label>
+            <input type="number" id="cantidad" name="correo" min="1" max="30" required>
+
+            <label for="phone"><i class="fas fa-dollar-sign"></i>Metodo de pago</label>
+            <select type="text" id="metodopago" name="telefono" required>
+                <option value="" disabled selected hidden>Seleccione metodo de pago</option>
+                <option value="SINPE MOVIL AL 86338619 / Yorle González Loaiza">SINPE MOVIL AL 86338619 / Yorle González
+                    Loaiza</option>
+                <option value="EFECTIVO">EFECTIVO</option>
+            </select>
+
+            <label for="phone"><i class="fas fa-truck"></i></i>Metodo de entrega</label>
+            <select type="text" id="metodoentrega" name="telefono" required>
+                <option value="" disabled selected hidden>Metodo de entrega del producto</option>
+                <option value="Entrega">Entrega Gratis solo en Cartago y sus
+                    alrededores</option>
+                <option value="Retirar en personal a la Ubicación: https://goo.gl/maps/PN6i4iWJQ6FK7kBDA">
+                    Retirar en personal a la Ubicación dada cuanto envie el mensaje</option>
+            </select>
+
+            <label for="mensaje"><i class="fas fa-envelope xdpad"></i>Instrucciones especiales (OPCIONAL)</label>
+            <textarea id="mensajeinstrucion" name="mensajee"></textarea>
+
+            <label for="mensaje"><i class="fas fa-map-marker-alt"></i></i>Su Ubicación (OPCIONAL SI LO QUIERE POR
+                ENVIO)</label>
+            <textarea id="mensajeubicacion" name="mensaje" placeholder="ENVIOS SOLO EN CARTAGO Y SUS ALREDEDORES"></textarea>
+
+            <input type="submit" value="Enviar Mensaje" id="btnSend">
+        </div>
+    </form>
+
+
+
+
+
+    <script>
+        function isMobile() {
+            if (sessionStorage.desktop)
+                return false;
+            else if (localStorage.mobile)
+                return true;
+            var mobile = ['iphone', 'ipad', 'android', 'blackberry', 'nokia', 'opera mini', 'windows mobile',
+                'windows phone', 'iemobile'
+            ];
+            for (var i in mobile)
+                if (navigator.userAgent.toLowerCase().indexOf(mobile[i].toLowerCase()) > 0) return true;
+            return false;
+        }
+        const $form = document.querySelector('#form');
+        const buttonSubmit = document.querySelector('#btnSend');
+        const urlDesktop =
+            'https://web.whatsapp.com/'; //https://api.whatsapp.com/send/?phone=50686338619&text&app_absent=0
+        const urlMobile = 'whatsapp://';
+        const phone = '50686338619';
+        $form.addEventListener('submit', (event) => {
+            event.preventDefault()
+            buttonSubmit.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i>'
+            buttonSubmit.disabled = true
+            setTimeout(() => {
+                let names = document.querySelector('#names').value
+                let producto = document.querySelector('#producto').value
+                let cantidad = document.querySelector('#cantidad').value
+                let metodopago = document.querySelector('#metodopago').value
+                let metodoentrega = document.querySelector('#metodoentrega').value
+                let mensajeinstrucion = document.querySelector('#mensajeinstrucion').value
+                let mensajeubicacion = document.querySelector('#mensajeubicacion').value
+                let message = 'send?phone=' + phone +
+                    '&text=*Hola, me gustaría realizar un pedido👇🏼*%0A%0A*NOMBRE*%0A' + names +
+                    '%0A%0A*🥐PRODUCTO🍰*%0A' + producto + '%0A%0A*CANTIDAD*%0A' + cantidad +
+                    '%0A%0A*METODO DE PAGO*%0A' + metodopago + '%0A%0A*METODO DE ENTREGA*%0A' + metodoentrega +
+                    '%0A%0A*INSTRUCCIONES ESPECIFICAS*%0A' + mensajeinstrucion +
+                    '%0A%0A*MI UBICACION ES:*%0A' + mensajeubicacion + ''
+                ''
+                if (isMobile()) {
+                    window.open(urlMobile + message, '_blank')
+                } else {
+                    window.open(urlDesktop + message, '_blank')
+                }
+                buttonSubmit.innerHTML = '<i class="fab fa-whatsapp"></i> Enviar WhatsApp'
+                buttonSubmit.innerHTML = window.location.href = "mensajeEnviadoPorWhatsApp.html";
+                buttonSubmit.disabled = false
+            }, 4000);
+        });
+    </script>
+
+    <script language="JavaScript">
+        javascript: window.history.forward(1);
+    </script>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
